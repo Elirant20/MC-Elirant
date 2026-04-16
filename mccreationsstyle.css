@@ -1,0 +1,17 @@
+.cool-glow {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #6200ea;
+  color: white;
+  border: none;
+  border-radius: 50px; /* Abgerundete Ecken */
+  cursor: pointer;
+  transition: 0.3s; /* Weicher Übergang */
+  box-shadow: 0 4px 15px rgba(98, 0, 234, 0.4);
+}
+
+.cool-glow:hover {
+  background: #3700b3;
+  transform: translateY(-3px); /* Button hebt sich leicht an */
+  box-shadow: 0 6px 20px rgba(98, 0, 234, 0.6);
+}
